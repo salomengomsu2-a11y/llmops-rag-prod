@@ -12,3 +12,6 @@
 *.json text
 *.py   text
 *.yml  text
+
+# Sample HR documents are data, not source code (GitHub language stats)
+data/** linguist-documentation
